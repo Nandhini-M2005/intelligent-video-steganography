@@ -22,6 +22,3 @@ Users can select the embedding technique while encoding the video.
 - OpenCV
 - NumPy
 
-## 🏆 Achievement
-🥈 Secured 2nd Prize – BioHack AI Hackathon  
-📍 KPR Institute of Technology
