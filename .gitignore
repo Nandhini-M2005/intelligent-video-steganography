@@ -1,0 +1,11 @@
+__pycache__/
+build/
+dist/
+*.pyc
+*.avi
+*.mp4
+*.mov
+*.spec
+secret.txt
+input_video/
+output/
